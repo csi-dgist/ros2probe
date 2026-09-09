@@ -134,7 +134,7 @@ The userspace runtime, CLI, and GUI are licensed under the [Apache License 2.0](
 
 ros2probe is developed at the **DGIST CSI Lab**. For design questions, collaboration proposals, or anything about the project or the paper, reach out to:
 
-- Sanghoon Lee — leesh2913@dgist.ac.kr
+- [Sanghoon Lee](https://github.com/Hun0130) — paper co-author and project contact; [research & tools](https://hun0130.github.io/) · [email](mailto:leesh2913@dgist.ac.kr)
 - Jisang Yu — julienyu@dgist.ac.kr
 
 For reproducible bugs and feature requests, please open a GitHub issue so the discussion stays public.
